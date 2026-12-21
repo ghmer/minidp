@@ -3,7 +3,7 @@
 # ---- build stage ------------------------------------------------------------
 # Versioned tags AND digests, so builds are reproducible and a poisoned tag
 # cannot flow into the image. Bump deliberately (go1.x.y + matching alpine).
-FROM golang:1.27.2-alpine3.24@sha256:f92b6ef800e499660581efdabdf25d9d817a9d124eaf900924f0504e7e27e12d AS build
+FROM golang:1.27.5-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868 AS build
 WORKDIR /src
 
 COPY go.mod go.sum ./
